@@ -1,0 +1,52 @@
+# Example config for scripts/cor_audit.py. Copy it into your site repo and edit.
+# Every key is optional; omitted keys use the defaults shown here.
+
+[site]
+base_url = "http://127.0.0.1:3000"   # audit a local build, staging, or production
+
+[pages]
+# Either list canonical paths...
+paths = ["/", "/pricing/"]
+# ...or sample from the sitemap, a few pages per page family.
+# sitemap = "/sitemap.xml"
+# sample_per_group = 5
+
+# Page families. The first group whose `match` regex fits a path applies.
+# `answer_pattern` says what "the answer" looks like on that family, so
+# "words before the first answer" measures the right thing.
+[[pages.groups]]
+match = "^/$"
+answer_pattern = '[$£€]\s?\d'
+
+[[pages.groups]]
+match = "^/products/"
+sample = 10
+answer_pattern = '[$£€]\s?\d'
+
+[[pages.groups]]
+match = "^/guides/"
+sample = 5
+answer_pattern = '\d'
+
+[content]
+root_tag = "main"                  # only text inside the first <main>; "" for the whole page
+prose_tags = ["p", "li"]           # scored as sentences
+heading_tags = ["h1", "h2", "h3"]  # count toward "words before the first answer" only
+# Data and controls are not prose. Quoted third-party text should not be rewritten,
+# so skip it too (blockquote is skipped by default).
+skip_tags = ["script", "style", "svg", "form", "select", "table", "noscript", "template", "blockquote"]
+skip_classes = ["dateline", "breadcrumb", "source-quote"]
+
+[entities]
+# What a good grammatical subject looks like on this site: product codes, place names,
+# model numbers. Used for the "entity subject" share.
+subject_patterns = ['\bR-\d{2,4}[A-Za-z]{0,2}\b']
+
+[facts]
+numeric_pattern = '[$£€]\s?\d[\d,]*(?:\.\d+)?|\d[\d,.]*\s?(?:%|lb\b|kg\b|acres?\b|ha\b|miles?\b|km\b|times\b)'
+answer_pattern = '[$£€]\s?\d'
+
+[limits]
+max_sentence_words = 30
+max_median_words = 16
+banned_openers = ["It", "Its", "That", "This", "These", "Those", "They", "Their"]

@@ -22,3 +22,11 @@ jobs:
 
       - name: Verify skills CLI discovery
         run: npx -y skills@latest add . --list
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Test reduce-cost-of-retrieval audit (standard library, no model)
+        run: python -m unittest discover -s skills/reduce-cost-of-retrieval/tests -v

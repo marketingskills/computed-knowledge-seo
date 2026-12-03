@@ -46,6 +46,15 @@ Use [keyword-led-compounding-engineering](skills/keyword-led-compounding-enginee
 npx skills add marketingskills/computed-knowledge-seo --skill keyword-led-compounding-engineering -y
 ```
 
+## Companion skill: Reduce Cost of Retrieval
+
+Use [reduce-cost-of-retrieval](skills/reduce-cost-of-retrieval/SKILL.md) to make each computed fact cheap for search and answer engines to lift: one fact per sentence, a named subject, one predicate per relationship, answer-first passages and facts that match across pages. It ships a runnable audit that measures words before the first answer, sentence limits and pronoun openers with the Python standard library, and adds dependency-parse metrics (clean subject-predicate-object triples) with an optional spaCy model.
+
+```bash
+npx skills add marketingskills/computed-knowledge-seo --skill reduce-cost-of-retrieval -y
+python3 skills/reduce-cost-of-retrieval/scripts/cor_audit.py --base http://localhost:3000 / /pricing/
+```
+
 ## What the skill teaches
 
 Computed Knowledge SEO treats SEO/AEO as a **data-product problem**:
@@ -134,6 +143,12 @@ skills/
       TYPESAFE-AI.md
   keyword-led-compounding-engineering/
     SKILL.md
+  reduce-cost-of-retrieval/
+    SKILL.md
+    scripts/cor_audit.py
+    examples/cor-audit.example.toml
+    references/EVIDENCE.md
+    tests/test_cor_audit.py
 LICENSE
 README.md
 ```
