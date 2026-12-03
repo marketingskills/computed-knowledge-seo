@@ -2,6 +2,10 @@
 
 These examples are not instructions to copy another site’s scoring system. Use them to recognize structural patterns.
 
+## Semantic launch and expansion cases
+
+See [Semantic launch and expansion](SEMANTIC-LAUNCH-AND-EXPANSION.md) for six source-linked practitioner case studies (Arabam Kaç Para, İstanbul Boğaziçi Enstitüsü, European Bartender School, Encazip, TeamColorCodes, Sunny Valley Networks/SaaS), their limits and operational gates. They supplement the architectural examples below; reported historical growth is not an independently audited forecast.
+
 ## Positive patterns
 
 ### Detailed.com — separate qualified evergreen demand from citation-led research
