@@ -97,6 +97,10 @@ Key rules:
 - **Validate editorial demand.** For bespoke one-off articles, use Google Ads Keyword Planner / Google Ads API data to validate demand and query language.
 - **Scale discoveries, not URLs.**
 
+## Intent-led semantic launches and expansion
+
+The [semantic launch and expansion reference](skills/computed-knowledge-seo/references/SEMANTIC-LAUNCH-AND-EXPANSION.md) translates six Koray Tuğberk Gübür case studies into operational gates: validate actual localized search intent, choose a coherent quality-first cohort, match page functionality to the user task, benchmark shared computation, publish complete networks and measure outcomes without extrapolating historical traffic claims. Expand by entities, meaningful attributes and contextual relationships, not URL quotas. The public page should perform the task before asking users to sign up; recurring value must come from real changes and decisions.
+
 ## Two publishing modes
 
 ### 1. Scaled computed pages
@@ -148,6 +152,8 @@ skills/
       CASE-STUDIES.md
       GRAPH-AND-GROUNDING.md
       KEYWORD-DEMAND.md
+      RECURRING-INFORMATION-NEEDS.md
+      SEMANTIC-LAUNCH-AND-EXPANSION.md
       TYPESAFE-AI.md
   keyword-led-compounding-engineering/
     SKILL.md
