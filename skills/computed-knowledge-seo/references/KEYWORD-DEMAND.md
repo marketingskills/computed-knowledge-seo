@@ -67,7 +67,9 @@ Separate:
 - conditions / safety intent
 - commercial / trip-planning intent
 
-Do not collapse different intents into one page just because keywords are similar.
+Do not collapse different intents into one page just because keywords are similar. Conversely, merge near-synonyms with the same task and substantial result overlap; do not sum pooled close-variant demand.
+
+For search-led pages, inspect actual localized Google organic results and features. Record result formats, task, audience, required answer, actual competitor URLs/ranks where observed, scope decision and evidence date in the canonical topical map. General search discovery is preliminary, not ranked Google evidence. Exclude incompatible and unknown intent from base eligible demand; treat mixed intent conservatively. An informational price report does not necessarily satisfy shopping intent; an occupational comparison is not a job-listing page. See [semantic launch and expansion](SEMANTIC-LAUNCH-AND-EXPANSION.md) for the full gate.
 
 ### 4. Ask whether the site has a differentiated answer
 
