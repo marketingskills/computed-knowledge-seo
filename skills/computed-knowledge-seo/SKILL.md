@@ -468,6 +468,8 @@ Reject:
 
 ## Real-world pattern tests
 
+Consult [the example library](case-studies/INDEX.md) for cross-industry candidates grouped by monetization, domain strategy and architecture, and [the SEO audit protocol](case-studies/SEMRUSH-AUDIT.md) to verify query patterns, traffic coverage and independent demand. Architectural examples are not proven organic or commercial successes.
+
 Read **references/CASE-STUDIES.md** for the pattern examples. For a worked example comparing original research, search-demand capture, and audience-qualified keyword patterns, read **case-studies/DETAILED-COM.md**.
 
 Use these shorthand tests:
