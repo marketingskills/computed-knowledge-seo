@@ -4,6 +4,14 @@
 
 **Build search visibility by creating facts that did not exist until you computed them.**
 
+## Core principle
+
+> The database ensures factual consistency. The computed knowledge provides originality. The presentation makes the information retrievable and understandable. The product gives users a reason to visit rather than simply read Google's answer.
+>
+> **Prioritize becoming the original source of a fact over becoming the best-formatted source of an already-known fact.**
+
+The first two layers are this skill. The presentation layer is the companion [Reduce Cost of Retrieval](skills/reduce-cost-of-retrieval/SKILL.md) skill.
+
 Computed Knowledge SEO is an Agent Skill for designing SEO and AEO systems around **novel, defensible knowledge produced from multiple datasets** rather than one-dimensional directories, generic information articles, or LLM-generated filler.
 
 The core idea:
