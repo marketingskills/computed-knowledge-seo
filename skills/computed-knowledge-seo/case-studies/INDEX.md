@@ -2,6 +2,10 @@
 
 Research date: 2026-12-03. 28 architectural candidates, including eight additional generic-query domain candidates. Existing [pattern tests](../references/CASE-STUDIES.md) and [Detailed.com worked audit](DETAILED-COM.md) remain available. No claim of organic success or financial performance without data.
 
+## Practitioner launch and expansion case studies
+
+The [semantic launch and expansion reference](../references/SEMANTIC-LAUNCH-AND-EXPANSION.md) covers six additional practitioner cases, separate from the architectural-candidate count below. Use its case-selection matrix, intent checks, quality gates and launch/expansion protocol. Reported outcomes are not independently verified causal evidence.
+
 ## Master index
 
 | Example | Domain | Domain strategy | Computation | Monetization |
