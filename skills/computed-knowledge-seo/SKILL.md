@@ -214,6 +214,20 @@ Separate the user's decision recurrence from data refresh cadence and total sear
 
 Read **[references/RECURRING-INFORMATION-NEEDS.md](references/RECURRING-INFORMATION-NEEDS.md)** for classification, opportunity assessment, product patterns and validation.
 
+### 10. Validate actual intent before investing
+
+For each canonical query cluster and target market, inspect actual localized organic results and SERP features. Classify the searcher's task and observed formats; record whether the proposed product satisfies the intent. Search-discovery samples are provisional, not verified Google ranks. Exclude incompatible or unknown intent from base addressable demand; do not sum overlapping close variants. Keyword volume, an EMD and low authority do not establish product-market or search-intent fit. Preserve evidence and scope decisions in one canonical topical map.
+
+### 11. Build a coherent quality-first launch network
+
+Define central entity, central intent, source context, core task-solving nodes and supporting outer nodes with contextual bridges. Choose a bounded first cohort (often 20–30 excellent pages if feasible, not a Google rule or quota). Validate each page's distinct purpose, actual competitors, usable default output and source readiness. Build one quality node and prove shared systems on at least two other entities before expanding. Publish a coherent complete cohort when ready; monitor initial ranking, indexation and subsequent changes without attributing causality or promising growth from historical case studies.
+
+### 12. The public page is the product
+
+Match visual semantics to the task: guide, tool, comparison, research report or pathway planner. The primary canonical landing page must perform the useful function implied by the query; don't place it exclusively on a competing synonym URL or behind signup. Give substantive public, crawlable answers; optional refinement, anonymous interaction, save and monitoring after meaningful value. Keep private state and unbounded facet URLs out of indexable surfaces.
+
+Read **[references/SEMANTIC-LAUNCH-AND-EXPANSION.md](references/SEMANTIC-LAUNCH-AND-EXPANSION.md)** for six practitioner cases, intent and authority evidence gates, canonical map fields, data-source engineering, page contracts, launch measurement and expansion.
+
 ## Two publishing modes
 
 ### Mode A — Scaled computed pages
@@ -301,7 +315,7 @@ For each question, identify:
 - observed vs modelled status
 - known biases or missingness
 
-Prefer independent signals over multiple copies of the same upstream source.
+Prefer independent signals over multiple copies of the same upstream source. Audit machine-readable interfaces, actual release cadence/lag, versioning, rights, stable identifiers and successful repeatable imports; distinguish static research from live feeds. Audit competitors' existing computations: a common public-data join is a baseline, not a moat.
 
 ### Step 3 — Define the common entity model
 
@@ -364,7 +378,7 @@ Potential surfaces:
 - atomic metric / data pages
 - API or downloadable data
 
-A page family should map to a distinct information need.
+A page family should map to a distinct information need and observed result format. Use a single canonical ledger and resolve near-synonym or cross-domain intent overlap before publication. Expand by adding entities, meaningful attributes or contextual relationships; improve existing URLs instead of creating duplicates.
 
 ### Step 8 — Design atomic citation-worthy facts
 
@@ -458,7 +472,7 @@ Would a generic LLM need this dataset or analysis to reproduce the answer accura
 ### Maintainability
 Can the source, metric, and rendering pipeline be refreshed reproducibly?
 
-If several gates fail, do not scale.
+Also require verified intent fit, a material advantage against actual competitors, usable answer-first presentation and reproducible source freshness. Hold any page that fails a hard evidence, safety, rights, intent or quality gate.
 
 ## Anti-patterns
 
@@ -480,7 +494,7 @@ Reject:
 
 Consult [the example library](case-studies/INDEX.md) for cross-industry candidates grouped by monetization, domain strategy and architecture, and [the SEO audit protocol](case-studies/SEMRUSH-AUDIT.md) to verify query patterns, traffic coverage and independent demand. Architectural examples are not proven organic or commercial successes.
 
-Read **references/CASE-STUDIES.md** for the pattern examples. For a worked example comparing original research, search-demand capture, and audience-qualified keyword patterns, read **case-studies/DETAILED-COM.md**.
+Read **references/CASE-STUDIES.md** for the pattern examples. For launch and expansion, read **[Semantic launch and expansion](references/SEMANTIC-LAUNCH-AND-EXPANSION.md)**: car valuation EMD, education/occupation networks, bartender education, energy economics, TeamColorCodes and SaaS acquisition. Historical practitioner reports are hypotheses, not controlled causal evidence. For a worked example comparing original research, search-demand capture, and audience-qualified keyword patterns, read **case-studies/DETAILED-COM.md**.
 
 Use these shorthand tests:
 
@@ -575,6 +589,8 @@ When asked to design a Computed Knowledge SEO opportunity, return:
 12. **Validation and refresh plan**
 13. **What not to build**
 14. **Information-need recurrence, return mechanism, monetization fit and validation plan**
+15. **Initial semantic network, localized intent ledger and page-format contracts**
+16. **Quality-node benchmark, release gates, cohort measurement and expansion rules**
 
 Prioritize a small number of high-information surfaces over a huge thin page count.
 
