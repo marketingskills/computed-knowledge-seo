@@ -29,3 +29,7 @@ Track authorized observations; platform rights and gaps. Preserve observation ti
 ## SEO snapshot
 
 Pending: database, scope, date, total traffic and keyword count, export coverage, strict brand/ambiguous generic/nonbrand shares, top page families and link evidence. See [audit protocol](SEMRUSH-AUDIT.md).
+
+### 2026-12-02 Semrush evidence
+
+See [dated comparative snapshot](snapshots/2026-12-02-BIKE-STEAMDB-STOCK-ANALYSIS.md) for observed search families, estimated traffic, brand heuristic and coverage caveats. Monetization results remain unknown.

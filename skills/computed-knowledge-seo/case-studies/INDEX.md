@@ -182,3 +182,13 @@ Measurement: RunRepeat, RTINGS. History: SteamDB, Home.co.uk, PVOutput. Transact
 ## SEO evidence
 
 Use [Semrush audit protocol](SEMRUSH-AUDIT.md); record dated aggregate snapshots in [snapshots](snapshots/README.md). Separate organic demand, research citations, tool use, and paid conversion. Avoid claiming causal EMD effects from observational cross-site comparisons.
+
+### First measured search snapshots (2026-12-02)
+
+| Domain | Reported overview organic traffic | Export country | Recognized brand share of row traffic | Main acquisition families |
+|---|---:|---|---:|---|
+| Bike Insights | 13.1k | US | 35.0% | Home, bikes, brands, comparison |
+| SteamDB | 4.5m (scope unconfirmed) | UK | 45.8% | App charts, app overviews, homepage, sales |
+| Stock Analysis | 1.3m | US | 0.9% (+1.8% ambiguous) | ETF and stock entity/attribute pages |
+
+[Full methodology and caveats](snapshots/2026-12-02-BIKE-STEAMDB-STOCK-ANALYSIS.md). Shares are heuristic, not validated nonbrand classifications; SteamDB UK traffic denominator is ~210k, not 4.5m.
