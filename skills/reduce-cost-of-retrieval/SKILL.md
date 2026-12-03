@@ -16,20 +16,26 @@ A search or answer engine that wants to quote your page has to find the passage,
 
 This skill is about the **authorship** side of that cost: how sentences, passages and templates are written. Page weight and server speed matter too (see the end), but they are not the focus here.
 
-## Why this matters: what Google has patented
+## Our position: this skill is opinionated
 
-Patents show mechanisms Google has protected, not proof that any is live in ranking today. They are still the best public description of how facts and answers are extracted. Details and dates are in [references/EVIDENCE.md](references/EVIDENCE.md).
+We believe Google extracts facts from sentences as subject–predicate–object triples, scores answer passages under their headings, and checks short answers against other sources. We believe this shapes what Google ranks, quotes and cites. Using this skill is a bet on that view.
 
-| Mechanism | Patent | What it implies for writing |
+Some of the view rests on strong evidence. The rest is our judgement from Google's patents. If you do not share the view, do not use the skill.
+
+| Mechanism | Evidence | What it means for writing |
 |---|---|---|
-| Facts extracted as (subject, attribute, object) triples using patterns built from **dependency parses of sentences** | US 9,672,251 *Extracting facts from documents* | A sentence whose grammar maps directly onto subject → predicate → value is the cheapest to extract. Pronoun subjects and stacked clauses break the pattern. |
-| Facts kept only when **corroborated across sources** for a common subject | US 8,682,913 *Corroborating facts extracted from multiple sources* | State the same fact the same way everywhere, including on your own pages. Contradictions cost trust. |
-| Candidate **answer passages** scored on how well they match the question and contain answer terms | US 9,940,367 *Scoring candidate answer passages* | Put the answer in the first sentence of the passage, in the words the question uses. |
-| Passage scores **adjusted by heading context** (the passage's position in the heading hierarchy) | US 9,959,315 *Context scoring adjustments for answer passages* | Headings should state the question; the passage directly under a heading should answer it. |
-| A short answer is checked against **passages from other results** before it is shown | US 12,248,529 *Multi source extraction and scoring of short query answers* | Precise, unit-bearing, dated statements agree with other sources more cleanly than vague ones. |
-| Documents ranked by **information gain** over what the user has already seen | US 11,354,342 *Contextual estimation of link information gain* | Repeating consensus is not enough; the cheap-to-extract fact should also be new. See [Computed Knowledge SEO](../computed-knowledge-seo/SKILL.md). |
+| Facts stored as **subject–predicate–object triples** | Patent US 9,672,251 extracts (subject, attribute, object) triples from **dependency parses of sentences**. The 2024 Content Warehouse leak has a `KnowledgeGraphTriple` model with subject, predicate and object fields and a negation flag. Google's 2014 Knowledge Vault paper describes web-scale fact extraction. | Write one fact per sentence, with the entity as the subject and the value in the predicate. |
+| Short answers **checked against other sources** | Google said in August 2022 that MUM checks featured snippet callouts against other high-quality sources for consensus. Patent US 12,248,529 (granted 2025) scores a candidate short answer against passages from other results. | State each fact precisely, with unit and date, and identically wherever it appears. |
+| Facts **corroborated** before they are trusted | Patent US 8,682,913 accepts facts about a subject only when sources corroborate them. | Make your own pages agree with each other. |
+| **Answer passages** scored against the question | Patent US 9,940,367. The leak's `QualityPreviewSnippetRadishFeatures` has a passage `answerScore`, and `QualityPreviewSnippetQueryTermCoverageFeatures` measures query-term coverage of snippets and titles. | Put the answer in the passage's first sentence, in the question's own words. |
+| Passages scored **in their heading context** | Patent US 9,959,315 (continued as US 11,409,748). The leak's `SdrPageAnchorsSitelink` scores headings and passages with `hpScore`, `geometryScore` and an embedding. | Write headings as the question; answer it directly beneath. |
+| **New information** beats repeated consensus | Patent US 11,354,342 scores information gain. Google's May 2026 guide to generative AI features in Search puts non-commodity content first. | Cheap-to-extract facts must also be new. See [Computed Knowledge SEO](../computed-knowledge-seo/SKILL.md). |
 
-"Cost of retrieval" as an SEO idea has been discussed publicly by Koray Tuğberk GÜBÜR, for example in his [Kalicube interview on the cost of retrieving versus not retrieving pages](https://kalicube.com/learning-spaces/knowledge-nuggets/seo/learn-to-balance-the-cost-of-retrieving-pages-versus-not-retrieving-for-google/). This skill is an independent, testable interpretation built from the patents above and measured with an open parser.
+Sources, dates and field names are in [references/EVIDENCE.md](references/EVIDENCE.md).
+
+Be the original source of a fact first. Then make that fact the easiest version to retrieve.
+
+"Cost of retrieval" as an SEO idea has been discussed publicly by Koray Tuğberk GÜBÜR, for example in his [Kalicube interview](https://kalicube.com/learning-spaces/knowledge-nuggets/seo/learn-to-balance-the-cost-of-retrieving-pages-versus-not-retrieving-for-google/).
 
 ## The authorship rules
 
@@ -145,7 +151,7 @@ Run the same command, compare with the baseline, and record before/after for cle
 
 - **The parser is a proxy.** No one outside Google can run Google's parser. A transformer model and a small model can disagree. The small model can read *"R-32 costs 1.14 times …"* as the noun phrase "R-32 costs". The transformer parses it as subject and verb. Report which model produced a number.
 - **Known false misses:** a count as the subject (*"2 of 10 sellers did not state…"*), list labels before a sentence (*"Seller: The highest offer…"*), and structured snippets that are labels rather than prose. Do not rewrite good copy to satisfy these.
-- **A higher score is not a ranking.** It means fewer places for an extractor to go wrong. Whether the fact is worth extracting is a separate question.
+- **A higher score means fewer places for an extractor to go wrong.** Whether the fact is worth extracting is a separate question.
 
 ## Worked example (anonymised)
 

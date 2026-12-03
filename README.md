@@ -48,7 +48,7 @@ npx skills add marketingskills/computed-knowledge-seo --skill keyword-led-compou
 
 ## Companion skill: Reduce Cost of Retrieval
 
-Use [reduce-cost-of-retrieval](skills/reduce-cost-of-retrieval/SKILL.md) to make each computed fact cheap for search and answer engines to lift: one fact per sentence, a named subject, one predicate per relationship, answer-first passages and facts that match across pages. It ships a runnable audit that measures words before the first answer, sentence limits and pronoun openers with the Python standard library, and adds dependency-parse metrics (clean subject-predicate-object triples) with an optional spaCy model.
+Use [reduce-cost-of-retrieval](skills/reduce-cost-of-retrieval/SKILL.md) to make each computed fact cheap for search and answer engines to lift: one fact per sentence, a named subject, one predicate per relationship, answer-first passages and facts that match across pages. The skill is opinionated: it bets that Google extracts facts as subject-predicate-object triples, scores answer passages and checks short answers against other sources, and that this shapes what gets ranked and cited. Some of that rests on strong evidence (Google's 2022 MUM consensus statement, the 2024 Content Warehouse leak, Google patents); the rest is our judgement. Use it if you share the bet. It ships a runnable audit that measures words before the first answer, sentence limits and pronoun openers with the Python standard library, and adds dependency-parse metrics (clean subject-predicate-object triples) with an optional spaCy model.
 
 ```bash
 npx skills add marketingskills/computed-knowledge-seo --skill reduce-cost-of-retrieval -y

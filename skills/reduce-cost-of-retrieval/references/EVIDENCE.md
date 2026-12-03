@@ -1,8 +1,29 @@
 # Evidence: patents and public documentation
 
-Checked against Google Patents and Google Search Central in December 2026. A patent shows a mechanism Google has protected; it does not show that the mechanism is used in ranking today. Quote the patent text, not secondary commentary, when making a claim.
+The sources behind the skill's position. Patents were checked on Google Patents, leaked field names on the published `google_api_content_warehouse` v0.4.0 docs, and Google statements on Google's own sites, in December 2026. The skill is opinionated: it treats these mechanisms as live. Where the evidence is a patent alone, that is our judgement.
 
-## Fact extraction
+## Google statements and research
+
+**MUM consensus checks on featured snippets (August 2022).** Google said its systems use MUM to check featured snippet callouts against other high-quality sources on the web for a general consensus, even when sources use different words. [Google blog: New ways we're helping you find high-quality information](https://blog.google/products/search/information-literacy/)
+
+**Knowledge Vault (2014).** Dong et al., *Knowledge Vault: A Web-Scale Approach to Probabilistic Knowledge Fusion*, KDD 2014. Google Research extracted facts as (subject, predicate, object) triples from web text, tables, page structure and annotations, and estimated the probability that each triple is true by fusing extractors with prior knowledge. [Google Research](https://research.google/pubs/knowledge-vault-a-web-scale-approach-to-probabilistic-knowledge-fusion/)
+
+**Generative AI features guide (May 2026).** Google's guide to optimizing for generative AI features in Search puts valuable, non-commodity content first: content that offers more than common knowledge anyone could write. [Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
+
+**AI grounding (2025).** In *United States v. Google*, the September 2025 remedies opinion describes FastSearch, a system that grounds Gemini responses on a smaller set of ranked web results. Answer engines retrieve fewer pages than organic search, so the facts on each retrieved page carry more weight.
+
+## Content Warehouse leak (2024)
+
+Internal Google API documentation published by mistake in 2024, browsable as the Elixir package [google_api_content_warehouse v0.4.0](https://hexdocs.pm/google_api_content_warehouse/0.4.0/). Field names and descriptions below are as documented there.
+
+- **`KnowledgeGraphTriple`**: "a Subject, a Predicate, and an Object", stored as `sub`, `pred` and `obj`. `isNegation` marks "a statement that the fact is false". `qualifierSets` exists but is marked experimental. `provenance` records where the triple came from.
+- **`QualityPreviewSnippetRadishFeatures`**: `answerScore` ("Answer score of the passage" for a NavBoost query), `passageCoverage` (token overlap between the passage and the snippet candidate), `similarityScore` (between the NavBoost query and the incoming query), `passageType` and `navboostQuery`.
+- **`QualityPreviewSnippetQueryTermCoverageFeatures`**: `snippetQueryTermCoverage`, `titleQueryTermCoverage` and `titleSnippetQueryTermCoverage`.
+- **`SdrPageAnchorsSitelink`**: `hpScore` ("heading/passage filtering"), `headingAbbrvScore`, `embedding` ("relevance scoring"), `geometryScore` (from section geometry), `level` and `text` (heading or reformulated text).
+
+## Patents
+
+### Fact extraction
 
 **US 9,672,251 B1 — Extracting facts from documents.** Google LLC. Filed 29 September 2014, granted 6 June 2017. [Google Patents](https://patents.google.com/patent/US9672251B1/en)
 
@@ -16,7 +37,7 @@ Learns attribute-value pairs for an object from contextual patterns (the visual 
 
 *Relevance:* consistent markup and structure for the same kind of fact across pages (tables, definition lists, repeated templates) makes those facts learnable.
 
-## Corroboration
+### Corroboration
 
 **US 8,682,913 B1 — Corroborating facts extracted from multiple sources.** Google LLC. Filed 31 March 2005, granted 25 March 2014. [Google Patents](https://patents.google.com/patent/US8682913B1/en)
 
@@ -30,7 +51,7 @@ Scores a top-ranked candidate answer passage against context passages from other
 
 *Relevance:* precise, unit-bearing, dated statements are easier to match against other sources than vague ones.
 
-## Answer passages
+### Answer passages
 
 **US 9,940,367 B1 — Scoring candidate answer passages.** Google LLC. Priority 13 August 2014, filed 12 August 2015, granted 10 April 2018. [Google Patents](https://patents.google.com/patent/US9940367B1/en)
 
@@ -44,13 +65,13 @@ Computes a heading vector for each candidate passage from its position in the pa
 
 *Relevance:* headings that state the question, with the answer directly beneath, give passages useful context.
 
-## Information gain
+### Information gain
 
 **US 11,354,342 B2 — Contextual estimation of link information gain.** Google LLC. Filed 18 October 2018, granted 7 June 2022. [Google Patents](https://patents.google.com/patent/US11354342B2/en)
 
 Uses a machine-learning model to score documents by the additional information they provide beyond what the user has already seen, largely described in an automated-assistant context.
 
-*Relevance:* cheap-to-extract facts still need to be new. See the Computed Knowledge SEO skill.
+*Relevance:* cheap-to-extract facts still need to be new. Google's May 2026 non-commodity guidance points the same way. See the Computed Knowledge SEO skill.
 
 ## Crawl capacity (secondary)
 
@@ -60,4 +81,4 @@ Crawl capacity limit rises when response times "(including latency and Time-to-F
 
 ## The term "cost of retrieval"
 
-Discussed publicly by Koray Tuğberk GÜBÜR, for example in a [Kalicube interview](https://kalicube.com/learning-spaces/knowledge-nuggets/seo/learn-to-balance-the-cost-of-retrieving-pages-versus-not-retrieving-for-google/) on balancing the cost of retrieving a page against the cost of not retrieving it. This skill's rules and measures are an independent interpretation based on the sources above.
+Discussed publicly by Koray Tuğberk GÜBÜR, for example in a [Kalicube interview](https://kalicube.com/learning-spaces/knowledge-nuggets/seo/learn-to-balance-the-cost-of-retrieving-pages-versus-not-retrieving-for-google/) on balancing the cost of retrieving a page against the cost of not retrieving it.
