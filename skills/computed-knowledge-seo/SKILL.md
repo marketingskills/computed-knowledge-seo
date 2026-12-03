@@ -208,6 +208,12 @@ Before generating a scalable page type, ask:
 
 If the answer is only “another record exists,” do not scale it yet.
 
+### 9. Design for recurring information needs
+
+Separate the user's decision recurrence from data refresh cadence and total search demand. For each audience and task, identify the trigger, active decision window, value of fresh information, and plausible return mechanism. Recurring monitoring and workflows can support retention and subscriptions; infrequent high-value decisions may suit transactional monetization instead. Never infer actual repeat usage or willingness to pay from search traffic alone.
+
+Read **[references/RECURRING-INFORMATION-NEEDS.md](references/RECURRING-INFORMATION-NEEDS.md)** for classification, opportunity assessment, product patterns and validation.
+
 ## Two publishing modes
 
 ### Mode A — Scaled computed pages
@@ -279,6 +285,8 @@ Weak:
 - What is an answering service?
 - What is AI?
 - What is snorkelling?
+
+Classify the information need by audience, decision trigger, recurrence, active window, freshness requirement and commercial value before selecting a product or monetization model.
 
 ### Step 2 — Inventory independent data sources
 
@@ -397,6 +405,8 @@ Track:
 - semantic classification errors
 - metric drift
 - keyword demand changes
+- repeat successful task completions, relevant-window return rates, saved items and opt-in alert use where available
+- paid conversion, renewal/churn and refresh/serving costs where relevant
 
 Use first-party observations to improve the dataset over time.
 
@@ -564,6 +574,7 @@ When asked to design a Computed Knowledge SEO opportunity, return:
 11. **Provenance / claim-ledger design**
 12. **Validation and refresh plan**
 13. **What not to build**
+14. **Information-need recurrence, return mechanism, monetization fit and validation plan**
 
 Prioritize a small number of high-information surfaces over a huge thin page count.
 

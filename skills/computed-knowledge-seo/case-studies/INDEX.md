@@ -179,6 +179,20 @@ An EMD candidate is a normalized domain stem matching a generic query (ignore hy
 
 Measurement: RunRepeat, RTINGS. History: SteamDB, Home.co.uk, PVOutput. Transaction data: EnergySage, ElectricityRates.com. Graph: OpenAlex, FlightConnections, The Wind Power. Prediction and modelling: AirDNA, BEV Database, EV Database, OpenSnow. Comparative geometry: Bike Insights, Airport Distance Calculator. Evidence synthesis: Examine. Contribution flywheel: Levels.fyi, PVOutput. Benchmarking and harmonization: Stock Analysis, EduRank, ChartExchange, Our World in Data, PopulationPyramid, US Inflation Calculator, Weather & Climate, US Electricity Rates, Climate Averages, Home Solar Atlas (candidate).
 
+## By recurring information need
+
+Provisional task-based groupings, not measured retention. Sites can appear in more than one group because audiences differ. See [recurrence framework](../references/RECURRING-INFORMATION-NEEDS.md).
+
+| Need pattern | Illustrative examples | Decision / trigger |
+|---|---|---|
+| Continuous monitoring | [Stock Analysis](STOCK-ANALYSIS.md), [SteamDB](STEAMDB.md), [ChartExchange](CHARTEXCHANGE.md), [PVOutput](PVOUTPUT.md) | Market, game, or generation changes |
+| Periodic professional workflow | [AirDNA](AIRDNA.md), [OpenAlex](OPENALEX.md), [The Wind Power](THE-WIND-POWER.md), [Examine](EXAMINE.md), [Our World in Data](OUR-WORLD-IN-DATA.md), [EduRank](EDURANK.md), [US Electricity Rates](US-ELECTRICITY-RATES.md), [PopulationPyramid.net](POPULATION-PYRAMID.md), [Levels.fyi](LEVELS-FYI.md), [Home.co.uk](HOME-CO-UK.md) | Reporting, benchmarking, research, recurring procurement |
+| Episodic / seasonal | [OpenSnow](OPENSNOW.md), [FlightConnections](FLIGHTCONNECTIONS.md), [Home.co.uk](HOME-CO-UK.md), [Levels.fyi](LEVELS-FYI.md), [Weather & Climate](WEATHER-AND-CLIMATE.md) | Trip, ski season, home or job search |
+| Infrequent high-value decision | [Bike Insights](BIKE-INSIGHTS.md), [RunRepeat](RUNREPEAT.md), [RTINGS](RTINGS.md), [EnergySage](ENERGYSAGE.md), [BEV Database](BEV-DATABASE.md), [EV Database](EV-DATABASE.md), [Home Solar Atlas](HOME-SOLAR-ATLAS.md), [ElectricityRates.com](ELECTRICITY-RATES.md) | Purchase, installation, switching provider |
+| Reference / ad hoc | [Airport Distance Calculator](AIRPORT-DISTANCE-CALCULATOR.md), [US Inflation Calculator](US-INFLATION-CALCULATOR.md), [Climate Averages](CLIMATE-AVERAGES.md), [PopulationPyramid.net](POPULATION-PYRAMID.md), [Our World in Data](OUR-WORLD-IN-DATA.md) | Specific calculation or lookup |
+
+Subscription potential depends on recurring value and willingness to pay, not simply frequency. Transactional opportunities can be excellent even when individual users rarely return. Actual repeat behavior remains unverified across these examples.
+
 ## SEO evidence
 
 Use [Semrush audit protocol](SEMRUSH-AUDIT.md); record dated aggregate snapshots in [snapshots](snapshots/README.md). Separate organic demand, research citations, tool use, and paid conversion. Avoid claiming causal EMD effects from observational cross-site comparisons.

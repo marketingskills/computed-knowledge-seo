@@ -12,6 +12,10 @@ Record normalized stem, candidate query, domain strategy, independent generic de
 
 Report totals, coverage, top page families, intent and query templates, nonbrand traffic and ambiguity, representative live URL audit, data computation, conversion offer, backlinks if available. Separate acquisition pages, original research and product activation. Monetization offers do not imply revenue. Prefer repeatable dated snapshots and note limitations.
 
+## Recurrence audit
+
+Classify leading query families by audience, decision trigger, expected recurrence, active-window duration, freshness requirement and likely monetization fit. Separate individual repeat use from recurring aggregate demand. Record visible return mechanisms (watchlists, saved comparisons, alerts, reports, API) as product evidence, not retention proof. Semrush cannot measure user-level repeat behavior or paid conversion. Use first-party cohort data when available, otherwise mark unknown. See [framework](../references/RECURRING-INFORMATION-NEEDS.md).
+
 ## Storage
 
-Public repo: retain dated aggregate Semrush snapshot summaries and methodology, including counts/coverage and derived distributions where license allows. User permits including snapshots; check provider terms before publishing raw licensed keyword-level exports. Store raw data privately if rights are unclear. No data exists yet.
+Public repo: retain dated aggregate Semrush snapshot summaries and methodology, including counts/coverage and derived distributions where license allows. User permits including snapshots; check provider terms before publishing raw licensed keyword-level exports. Store raw data privately if rights are unclear. See the dated snapshots index for received data.
