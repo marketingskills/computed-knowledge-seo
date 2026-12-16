@@ -63,6 +63,14 @@ npx skills add marketingskills/computed-knowledge-seo --skill reduce-cost-of-ret
 python3 skills/reduce-cost-of-retrieval/scripts/cor_audit.py --base http://localhost:3000 / /pricing/
 ```
 
+## Companion skill: Computed Knowledge Design
+
+Use [computed-knowledge-design](skills/computed-knowledge-design/SKILL.md) for the visual layer: pick the one centerpiece that answers the user's question, match the chart or tool to the shape of the data, and check accuracy, accessibility and indexability before shipping. It includes an [annotated gallery](skills/computed-knowledge-design/examples/README.md) of 28 third-party data products (WeatherSpark, FRED, Our World in Data, RTINGS, Levels.fyi, FlightConnections and more), with desktop and mobile screenshots and notes on what to borrow and what to avoid.
+
+```bash
+npx skills add marketingskills/computed-knowledge-seo --skill computed-knowledge-design -y
+```
+
 ## What the skill teaches
 
 Computed Knowledge SEO treats SEO/AEO as a **data-product problem**:
@@ -155,6 +163,12 @@ skills/
       RECURRING-INFORMATION-NEEDS.md
       SEMANTIC-LAUNCH-AND-EXPANSION.md
       TYPESAFE-AI.md
+  computed-knowledge-design/
+    SKILL.md
+    examples/
+      README.md
+      desktop/*.jpg
+      mobile/*.jpg
   keyword-led-compounding-engineering/
     SKILL.md
   reduce-cost-of-retrieval/
